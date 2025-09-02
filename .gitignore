@@ -5,5 +5,5 @@
 .DS_Store
 
 # Env files
-.env
-.env.*
+config.bat
+node_modules
